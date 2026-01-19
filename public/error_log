@@ -1,0 +1,10 @@
+[18-Jan-2026 11:27:40 Asia/Jakarta] PHP Warning:  include(/home/dgefgadl/Backend/vendor/symfony/http-foundation/Request.php): Failed to open stream: No such file or directory in /home/dgefgadl/Backend/vendor/composer/ClassLoader.php on line 576
+[18-Jan-2026 11:27:40 Asia/Jakarta] PHP Warning:  include(/home/dgefgadl/Backend/vendor/symfony/http-foundation/Request.php): Failed to open stream: No such file or directory in /home/dgefgadl/Backend/vendor/composer/ClassLoader.php on line 576
+[18-Jan-2026 11:27:40 Asia/Jakarta] PHP Warning:  include(): Failed opening '/home/dgefgadl/Backend/vendor/composer/../symfony/http-foundation/Request.php' for inclusion (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/dgefgadl/Backend/vendor/composer/ClassLoader.php on line 576
+[18-Jan-2026 11:27:40 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Request" not found in /home/dgefgadl/Backend/vendor/laravel/framework/src/Illuminate/Http/Request.php:29
+Stack trace:
+#0 /home/dgefgadl/Backend/vendor/composer/ClassLoader.php(576): include()
+#1 /home/dgefgadl/Backend/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#2 /home/dgefgadl/Backend/public/index.php(19): Composer\Autoload\ClassLoader->loadClass()
+#3 {main}
+  thrown in /home/dgefgadl/Backend/vendor/laravel/framework/src/Illuminate/Http/Request.php on line 29
